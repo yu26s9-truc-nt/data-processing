@@ -4,7 +4,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-public class App {
+import com.pluralsight.Person;
+
+public class Program {
     public static Scanner scanner = new Scanner(System.in);
 
     public static void searchByName(List<Person> people) {
